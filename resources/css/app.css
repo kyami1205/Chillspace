@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Bootstrap Overrides for Indigo Theme */
+:root {
+    --bs-primary: #4f46e5;      /* Indigo 600 */
+    --bs-primary-rgb: 79, 70, 229;
+    --bs-link-color: #4f46e5;
+    --bs-body-bg: #eef2ff;      /* Indigo 50 (Soft Tint) */
+    --bs-body-color: #334155;   /* Slate 700 */
+}
+
+/* Dark Mode Bootstrap Overrides */
+.dark {
+    --bs-body-bg: #0f172a;      /* Slate 900 */
+    --bs-body-color: #cbd5e1;   /* Slate 300 */
+    --bs-primary: #6366f1;      /* Indigo 500 (Lighter for dark mode) */
+}
+
+/* Custom Utilities for Teal Accents */
+.text-teal { color: #14b8a6 !important; }
+.bg-teal { background-color: #14b8a6 !important; }
+.border-teal { border-color: #14b8a6 !important; }
