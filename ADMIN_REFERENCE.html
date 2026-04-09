@@ -1,0 +1,483 @@
+<?php
+
+/**
+ * 🔐 PANDUAN QUICK REFERENCE - Admin Panel ChillSpace
+ * 
+ * File ini adalah referensi cepat untuk mengakses admin panel
+ */
+
+?>
+
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Admin Panel Reference - ChillSpace</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            body {
+                font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                min-height: 100vh;
+                padding: 20px;
+            }
+            .container {
+                max-width: 800px;
+                margin: 0 auto;
+                background: white;
+                border-radius: 12px;
+                padding: 40px;
+                box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            }
+            h1 {
+                color: #667eea;
+                margin-bottom: 10px;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+            .subtitle {
+                color: #999;
+                margin-bottom: 30px;
+                font-size: 14px;
+            }
+            .section {
+                margin-bottom: 30px;
+                padding-bottom: 20px;
+                border-bottom: 1px solid #eee;
+            }
+            .section:last-child {
+                border-bottom: none;
+            }
+            h2 {
+                color: #333;
+                font-size: 1.2rem;
+                margin-bottom: 15px;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+            }
+            .credentials {
+                background: #f8f9fa;
+                padding: 15px;
+                border-radius: 8px;
+                border-left: 4px solid #667eea;
+                font-family: "Courier New", monospace;
+                margin-bottom: 15px;
+            }
+            .field {
+                margin-bottom: 12px;
+            }
+            .field label {
+                display: block;
+                font-weight: 600;
+                color: #667eea;
+                margin-bottom: 5px;
+                font-size: 12px;
+                text-transform: uppercase;
+            }
+            .field value {
+                display: block;
+                background: white;
+                padding: 8px 12px;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                font-size: 14px;
+                word-break: break-all;
+            }
+            .warning {
+                background: #fff3cd;
+                border-left: 4px solid #ffc107;
+                padding: 15px;
+                border-radius: 4px;
+                margin-bottom: 15px;
+                font-size: 14px;
+                color: #856404;
+            }
+            .success {
+                background: #d4edda;
+                border-left: 4px solid #28a745;
+                padding: 15px;
+                border-radius: 4px;
+                margin-bottom: 15px;
+                font-size: 14px;
+                color: #155724;
+            }
+            .link-btn {
+                display: inline-block;
+                padding: 12px 24px;
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                text-decoration: none;
+                border-radius: 6px;
+                margin-top: 15px;
+                transition: transform 0.2s;
+            }
+            .link-btn:hover {
+                transform: translateY(-2px);
+            }
+            code {
+                background: #f4f4f4;
+                padding: 2px 6px;
+                border-radius: 3px;
+                font-family: "Courier New", monospace;
+                color: #d63384;
+            }
+            .step {
+                background: #f8f9fa;
+                padding: 15px;
+                border-radius: 8px;
+                margin-bottom: 10px;
+                border-left: 4px solid #667eea;
+            }
+            .step-number {
+                display: inline-block;
+                background: #667eea;
+                color: white;
+                width: 28px;
+                height: 28px;
+                border-radius: 50%;
+                text-align: center;
+                line-height: 28px;
+                font-weight: bold;
+                margin-right: 10px;
+            }
+            .copy-btn {
+                background: #667eea;
+                color: white;
+                border: none;
+                padding: 4px 8px;
+                border-radius: 4px;
+                cursor: pointer;
+                font-size: 12px;
+                float: right;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 15px;
+            }
+            th {
+                background: #f8f9fa;
+                padding: 12px;
+                text-align: left;
+                border-bottom: 2px solid #667eea;
+                font-weight: 600;
+                color: #333;
+            }
+            td {
+                padding: 12px;
+                border-bottom: 1px solid #eee;
+            }
+            tr:hover {
+                background: #f8f9fa;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>🔐 Admin Panel Reference</h1>
+            <p class="subtitle">ChillSpace - Mitra Management System</p>
+
+            <!-- LOGIN INFO -->
+            <div class="section">
+                <h2>🎯 Akses Admin Panel</h2>
+
+                <div class="credentials">
+                    <div class="field">
+                        <label>URL Login:</label>
+                        <value>http://localhost:8000/admin/login</value>
+                    </div>
+                </div>
+
+                <div class="credentials">
+                    <div class="field">
+                        <label>Email:</label>
+                        <value>admin@chillspace.com</value>
+                    </div>
+                    <div class="field">
+                        <label>Password:</label>
+                        <value>admin123456</value>
+                    </div>
+                </div>
+
+                <div class="warning">
+                    <strong>⚠️ PENTING!</strong> Ubah password default setelah
+                    login pertama kali untuk alasan keamanan.
+                </div>
+            </div>
+
+            <!-- LINKS -->
+            <div class="section">
+                <h2>🔗 Link Penting</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Page</th>
+                            <th>URL</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Admin Login</td>
+                            <td><code>/admin/login</code></td>
+                            <td>✅ Aktif</td>
+                        </tr>
+                        <tr>
+                            <td>Admin Dashboard</td>
+                            <td><code>/admin/dashboard</code></td>
+                            <td>✅ Aktif (perlu login)</td>
+                        </tr>
+                        <tr>
+                            <td>User Login</td>
+                            <td><code>/login</code></td>
+                            <td>✅ Aktif</td>
+                        </tr>
+                        <tr>
+                            <td>User Register</td>
+                            <td><code>/register</code></td>
+                            <td>✅ Aktif</td>
+                        </tr>
+                        <tr>
+                            <td>Homepage</td>
+                            <td><code>/</code></td>
+                            <td>✅ Aktif</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <a href="http://localhost:8000/admin/login" class="link-btn">
+                    → Buka Admin Panel Sekarang
+                </a>
+            </div>
+
+            <!-- CHANGE PASSWORD -->
+            <div class="section">
+                <h2>🔑 Cara Mengubah Password Admin</h2>
+
+                <p style="margin-bottom: 15px">
+                    Pilih salah satu metode di bawah:
+                </p>
+
+                <h3 style="font-size: 1rem; margin-bottom: 10px">
+                    Metode 1: Via Tinker (Recommended)
+                </h3>
+                <div class="step">
+                    <span class="step-number">1</span>
+                    Buka terminal di project directory
+                </div>
+                <div class="step">
+                    <span class="step-number">2</span>
+                    Jalankan: <code>php artisan tinker</code>
+                </div>
+                <div class="step">
+                    <span class="step-number">3</span>
+                    Paste command ini:
+                    <pre
+                        style="
+                            background: white;
+                            padding: 10px;
+                            margin-top: 10px;
+                            border-radius: 4px;
+                            border: 1px solid #ddd;
+                        "
+                    >
+$admin = App\Models\Admin::find(1);
+$admin->password = bcrypt('password_baru_anda');
+$admin->save();
+echo "Password updated!";</pre
+                    >
+                </div>
+                <div class="step">
+                    <span class="step-number">4</span>
+                    Ketik: <code>exit</code> untuk keluar
+                </div>
+
+                <h3
+                    style="
+                        font-size: 1rem;
+                        margin-bottom: 10px;
+                        margin-top: 20px;
+                    "
+                >
+                    Metode 2: Via Database
+                </h3>
+                <p style="margin-bottom: 10px">
+                    Gunakan phpMyAdmin atau MySQL client:
+                </p>
+                <pre
+                    style="
+                        background: #f4f4f4;
+                        padding: 15px;
+                        border-radius: 4px;
+                        overflow-x: auto;
+                        font-family: monospace;
+                        font-size: 13px;
+                    "
+                >
+UPDATE admins 
+SET password = '$2y$12$...' 
+WHERE email = 'admin@chillspace.com';</pre
+                >
+                <p style="margin-top: 10px; font-size: 12px; color: #999">
+                    ⚠️ Ganti '$2y$12$...' dengan bcrypt hash dari password baru
+                </p>
+
+                <h3
+                    style="
+                        font-size: 1rem;
+                        margin-bottom: 10px;
+                        margin-top: 20px;
+                    "
+                >
+                    Metode 3: Via Controller (Future)
+                </h3>
+                <p style="margin-bottom: 10px">
+                    Akan ditambahkan fitur change password di admin dashboard
+                </p>
+            </div>
+
+            <!-- TROUBLESHOOTING -->
+            <div class="section">
+                <h2>🐛 Troubleshooting</h2>
+
+                <div style="margin-bottom: 20px">
+                    <strong>Q: Lupa password admin?</strong><br />
+                    <p style="margin-top: 8px">
+                        A: Reset menggunakan Tinker atau Database (lihat bagian
+                        di atas)
+                    </p>
+                </div>
+
+                <div style="margin-bottom: 20px">
+                    <strong
+                        >Q: Login tidak berhasil, email benar tapi password
+                        salah?</strong
+                    ><br />
+                    <p style="margin-top: 8px">
+                        A: Password case-sensitive. Pastikan Caps Lock OFF. Coba
+                        reset password.
+                    </p>
+                </div>
+
+                <div style="margin-bottom: 20px">
+                    <strong>Q: Error "Table 'admins' doesn't exist"?</strong
+                    ><br />
+                    <p style="margin-top: 8px">
+                        A: Jalankan: <code>php artisan migrate --force</code>
+                    </p>
+                </div>
+
+                <div style="margin-bottom: 20px">
+                    <strong>Q: Tidak bisa akses /admin/dashboard?</strong><br />
+                    <p style="margin-top: 8px">
+                        A: Pastikan sudah login dengan benar. Cek guard 'admin'
+                        di config/auth.php
+                    </p>
+                </div>
+            </div>
+
+            <!-- SECURITY -->
+            <div class="section">
+                <h2>🛡️ Security Checklist</h2>
+
+                <div style="margin-bottom: 15px">
+                    <label
+                        style="
+                            display: flex;
+                            align-items: center;
+                            gap: 10px;
+                            cursor: pointer;
+                            margin-bottom: 10px;
+                        "
+                    >
+                        <input type="checkbox" /> ✅ Password default sudah
+                        diubah
+                    </label>
+                    <label
+                        style="
+                            display: flex;
+                            align-items: center;
+                            gap: 10px;
+                            cursor: pointer;
+                            margin-bottom: 10px;
+                        "
+                    >
+                        <input type="checkbox" /> ✅ Hanya mitra yang tahu
+                        password admin
+                    </label>
+                    <label
+                        style="
+                            display: flex;
+                            align-items: center;
+                            gap: 10px;
+                            cursor: pointer;
+                            margin-bottom: 10px;
+                        "
+                    >
+                        <input type="checkbox" /> ✅ Database sudah di-backup
+                    </label>
+                    <label
+                        style="
+                            display: flex;
+                            align-items: center;
+                            gap: 10px;
+                            cursor: pointer;
+                            margin-bottom: 10px;
+                        "
+                    >
+                        <input type="checkbox" /> ✅ HTTPS/SSL sudah disetup
+                        (production)
+                    </label>
+                    <label
+                        style="
+                            display: flex;
+                            align-items: center;
+                            gap: 10px;
+                            cursor: pointer;
+                            margin-bottom: 10px;
+                        "
+                    >
+                        <input type="checkbox" /> ✅ Admin email sudah
+                        diverifikasi
+                    </label>
+                </div>
+            </div>
+
+            <!-- SUPPORT -->
+            <div class="section">
+                <h2>📞 Support & Documentation</h2>
+
+                <p style="margin-bottom: 15px">
+                    Untuk informasi lebih detail, lihat file:
+                </p>
+                <ul style="margin-left: 20px; margin-bottom: 15px">
+                    <li>
+                        <code>ADMIN_SETUP.md</code> - Dokumentasi lengkap sistem
+                        auth
+                    </li>
+                    <li>
+                        <code>IMPLEMENTATION_SUMMARY.md</code> - Ringkasan
+                        implementasi
+                    </li>
+                </ul>
+
+                <p style="margin-bottom: 15px">
+                    Atau hubungi development team dengan:
+                </p>
+                <ul style="margin-left: 20px">
+                    <li>Error message lengkap</li>
+                    <li>Screenshot dari error</li>
+                    <li>Output dari: <code>php artisan --version</code></li>
+                </ul>
+            </div>
+        </div>
+    </body>
+</html>
